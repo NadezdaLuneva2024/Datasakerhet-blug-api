@@ -4,6 +4,7 @@ node_modules/
 # Miljövariabler (t.ex. lösenord, API-nycklar, db)
 .env
 
+.vs
 
 db-credentials.js
 
